@@ -53,7 +53,7 @@ group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem 'web-console'
 
-  gem 'rubocop', '~> 1.0'
+  gem 'rubocop', '~> 1.82'
   gem 'rubocop-rails'
   gem 'rubocop-shopify', require: false
 end
